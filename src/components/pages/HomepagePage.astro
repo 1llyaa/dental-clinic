@@ -16,6 +16,8 @@ const t = getTranslations(locale);
 const h = t.home;
 const prefix = locale === 'cs' ? '' : `/${locale}`;
 const svcCardImages = [implantatyImg, prfCentrifugaImg, estetikaImg, hygienaImg];
+// Reviews hidden until real Google reviews are collected — flip to true to show.
+const showReviews = false;
 ---
 <Base title={h.meta.title} description={h.meta.description} locale={locale}>
 
@@ -90,7 +92,6 @@ const svcCardImages = [implantatyImg, prfCentrifugaImg, estetikaImg, hygienaImg]
     <div class="wrap">
       <div class="section-label">{h.team.label}</div>
       <h2 class="section-title">{h.team.title}</h2>
-      <p class="section-sub">{h.team.sub}</p>
       <div class="team-grid">
         {h.team.members.map((member, i) => (
           <div class="team-card fade-in" style={i > 0 ? `animation-delay:${i * 0.1}s` : ''}>
@@ -105,6 +106,7 @@ const svcCardImages = [implantatyImg, prfCentrifugaImg, estetikaImg, hygienaImg]
     </div>
   </section>
 
+  {showReviews && (
   <section class="reviews">
     <div class="wrap">
       <div class="section-label">{h.reviews.label}</div>
@@ -137,6 +139,7 @@ const svcCardImages = [implantatyImg, prfCentrifugaImg, estetikaImg, hygienaImg]
       </div>
     </div>
   </section>
+  )}
 
   <section class="faq">
     <div class="wrap">

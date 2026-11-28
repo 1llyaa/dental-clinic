@@ -132,12 +132,12 @@ img {
 .nav-logo {
   grid-column: 1;
   justify-self: start;
-  font-family: var(--font-display);
-  font-size: 20px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--taupe-700);
-  font-weight: 400;
+  display: flex;
+  align-items: center;
+}
+.nav-logo img {
+  height: 40px;
+  width: auto;
 }
 .nav-links {
   grid-column: 2;
@@ -1067,12 +1067,15 @@ img {
   justify-self: end;
 }
 .footer-brand {
-  font-family: var(--font-display);
-  font-size: 16px;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--taupe-400);
-  margin-bottom: 0.5rem;
+  display: inline-block;
+  margin-bottom: 0.75rem;
+}
+.footer-brand img {
+  height: 44px;
+  width: auto;
+  /* logo has black text — render as light monochrome on dark footer */
+  filter: brightness(0) invert(1);
+  opacity: 0.7;
 }
 .footer-legal-id {
   font-size: 12px;
@@ -1166,6 +1169,12 @@ img {
 }
 .svc-block:nth-child(even) .svc-block-inner > * {
   direction: ltr;
+}
+.svc-block-inner.no-photo {
+  grid-template-columns: 1fr;
+}
+.svc-block-inner.no-photo .svc-block-text {
+  max-width: 720px;
 }
 .svc-block-text h2 {
   font-family: var(--font-display);
@@ -1895,4 +1904,47 @@ img {
   .cta-meta-dot {
     display: none;
   }
+}
+
+/* ── 404 ── */
+.not-found {
+  min-height: 65vh;
+  display: flex;
+  align-items: center;
+  padding: 6rem 0 7rem;
+  text-align: center;
+}
+.not-found .wrap {
+  width: 100%;
+}
+.not-found h1 {
+  font-family: var(--font-display);
+  font-size: clamp(32px, 4.5vw, 44px);
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+}
+.not-found p {
+  font-size: 17px;
+  color: var(--text-secondary);
+  max-width: 520px;
+  margin: 0 auto 2.25rem;
+  line-height: 1.7;
+}
+.not-found-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem 2rem;
+}
+.not-found-phone {
+  color: var(--text-secondary);
+  font-size: 15px;
+  border-bottom: 1px solid var(--border-light);
+  transition: color 0.2s, border-color 0.2s;
+}
+.not-found-phone:hover {
+  color: var(--text-primary);
+  border-color: currentColor;
 }

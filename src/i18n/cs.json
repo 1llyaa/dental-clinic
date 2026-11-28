@@ -103,14 +103,13 @@
     "team": {
       "label": "Váš tým",
       "title": "Lidé, o které se postaráte",
-      "sub": "Fotografie a biografie doplníme po fotografickém ateliéru.",
       "members": [
         { "name": "MDDr. Nina Štěrbáková", "role": "Hlavní zubní lékařka", "photo": "nina-sterbakova.jpg" },
         { "name": "MDDr. Eva Richterová", "role": "Zubní lékařka", "photo": "eva-richterova.jpg" },
-        { "name": "MDDr. Alžběta Votrubová", "role": "Zubní lékařka" },
+        { "name": "MDDr. Alžběta Votrubová", "role": "Zubní lékařka", "photo": "alzbeta-votrubova.jpg" },
         { "name": "Radka Paulusová, DiS.", "role": "Dentální hygienistka", "photo": "radka-paulusova.jpg" },
         { "name": "Natálie Barčáková, DiS.", "role": "Dentální hygienistka", "photo": "natalie-barcakova.jpg" },
-        { "name": "Eva Kýčková", "role": "Zdravotní sestra" },
+        { "name": "Eva Kýčková", "role": "Zdravotní sestra", "photo": "eva-kyckova.jpg" },
         { "name": "Romana Parýzková", "role": "Zdravotní sestra", "photo": "romana-paryzkova.jpg" },
         { "name": "Lucie Sluková", "role": "Zdravotní sestra", "photo": "lucie-slukova.jpg" }
       ]
@@ -311,14 +310,13 @@
     "team": {
       "label": "Váš tým",
       "title": "Lidé, o které se postaráte",
-      "sub": "Fotografie a biografie doplníme po fotografickém ateliéru.",
       "members": [
         { "name": "MDDr. Nina Štěrbáková", "role": "Hlavní zubní lékařka", "photo": "nina-sterbakova.jpg" },
         { "name": "MDDr. Eva Richterová", "role": "Zubní lékařka", "photo": "eva-richterova.jpg" },
-        { "name": "MDDr. Alžběta Votrubová", "role": "Zubní lékařka" },
+        { "name": "MDDr. Alžběta Votrubová", "role": "Zubní lékařka", "photo": "alzbeta-votrubova.jpg" },
         { "name": "Radka Paulusová, DiS.", "role": "Dentální hygienistka", "photo": "radka-paulusova.jpg" },
         { "name": "Natálie Barčáková, DiS.", "role": "Dentální hygienistka", "photo": "natalie-barcakova.jpg" },
-        { "name": "Eva Kýčková", "role": "Zdravotní sestra" },
+        { "name": "Eva Kýčková", "role": "Zdravotní sestra", "photo": "eva-kyckova.jpg" },
         { "name": "Romana Parýzková", "role": "Zdravotní sestra", "photo": "romana-paryzkova.jpg" },
         { "name": "Lucie Sluková", "role": "Zdravotní sestra", "photo": "lucie-slukova.jpg" }
       ]
@@ -423,5 +421,16 @@
       "sub": "Recepce vám pomůže najít termín a odpoví na základní otázky ještě před návštěvou.",
       "hours": "Po–Pá 8:00–16:00"
     }
+  },
+  "notFound": {
+    "meta": {
+      "title": "Stránka nenalezena — Dentiyak",
+      "description": "Požadovaná stránka neexistuje."
+    },
+    "label": "Chyba 404",
+    "h1": "Stránka nenalezena",
+    "text": "Stránka, kterou hledáte, neexistuje nebo byla přesunuta. Pokračujte na úvodní stránku, nebo nám zavolejte.",
+    "home": "Zpět na úvod",
+    "call": "Zavolat"
   }
 }

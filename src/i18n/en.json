@@ -103,14 +103,13 @@
     "team": {
       "label": "Your team",
       "title": "The people who will take care of you",
-      "sub": "Photos and biographies to follow after the photo shoot.",
       "members": [
         { "name": "MDDr. Nina Štěrbáková", "role": "Head Dentist", "photo": "nina-sterbakova.jpg" },
         { "name": "MDDr. Eva Richterová", "role": "Dentist", "photo": "eva-richterova.jpg" },
-        { "name": "MDDr. Alžběta Votrubová", "role": "Dentist" },
+        { "name": "MDDr. Alžběta Votrubová", "role": "Dentist", "photo": "alzbeta-votrubova.jpg" },
         { "name": "Radka Paulusová, DiS.", "role": "Dental Hygienist", "photo": "radka-paulusova.jpg" },
         { "name": "Natálie Barčáková, DiS.", "role": "Dental Hygienist", "photo": "natalie-barcakova.jpg" },
-        { "name": "Eva Kýčková", "role": "Dental Nurse" },
+        { "name": "Eva Kýčková", "role": "Dental Nurse", "photo": "eva-kyckova.jpg" },
         { "name": "Romana Parýzková", "role": "Dental Nurse", "photo": "romana-paryzkova.jpg" },
         { "name": "Lucie Sluková", "role": "Dental Nurse", "photo": "lucie-slukova.jpg" }
       ]
@@ -311,14 +310,13 @@
     "team": {
       "label": "Your team",
       "title": "The people who will take care of you",
-      "sub": "Photos and biographies to follow after the photo shoot.",
       "members": [
         { "name": "MDDr. Nina Štěrbáková", "role": "Head Dentist", "photo": "nina-sterbakova.jpg" },
         { "name": "MDDr. Eva Richterová", "role": "Dentist", "photo": "eva-richterova.jpg" },
-        { "name": "MDDr. Alžběta Votrubová", "role": "Dentist" },
+        { "name": "MDDr. Alžběta Votrubová", "role": "Dentist", "photo": "alzbeta-votrubova.jpg" },
         { "name": "Radka Paulusová, DiS.", "role": "Dental Hygienist", "photo": "radka-paulusova.jpg" },
         { "name": "Natálie Barčáková, DiS.", "role": "Dental Hygienist", "photo": "natalie-barcakova.jpg" },
-        { "name": "Eva Kýčková", "role": "Dental Nurse" },
+        { "name": "Eva Kýčková", "role": "Dental Nurse", "photo": "eva-kyckova.jpg" },
         { "name": "Romana Parýzková", "role": "Dental Nurse", "photo": "romana-paryzkova.jpg" },
         { "name": "Lucie Sluková", "role": "Dental Nurse", "photo": "lucie-slukova.jpg" }
       ]
@@ -417,5 +415,16 @@
       "sub": "Reception will help you find an appointment and answer basic questions before your visit.",
       "hours": "Mon–Fri 8:00–16:00"
     }
+  },
+  "notFound": {
+    "meta": {
+      "title": "Page not found — Dentiyak",
+      "description": "The requested page does not exist."
+    },
+    "label": "Error 404",
+    "h1": "Page not found",
+    "text": "The page you are looking for does not exist or has been moved. Continue to the homepage or give us a call.",
+    "home": "Back to homepage",
+    "call": "Call us"
   }
 }

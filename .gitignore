@@ -1,3 +1,5 @@
 /illya web nina
 /dist/
 /node_modules/
+.DS_Store
+.astro/

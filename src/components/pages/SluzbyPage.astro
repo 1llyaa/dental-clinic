@@ -49,7 +49,7 @@ const svcPhotos: (ImageMetadata | null)[] = [
   {s.services.map((svc, i) => (
     <section class="svc-block" id={svc.id}>
       <div class="wrap">
-        <div class="svc-block-inner fade-in">
+        <div class:list={['svc-block-inner', 'fade-in', { 'no-photo': !svcPhotos[i] }]}>
           <div class="svc-block-text">
             <h2>{svc.title}</h2>
             {'paragraphs' in svc && (svc as any).paragraphs.map((p: string) => <p>{p}</p>)}
@@ -69,9 +69,11 @@ const svcPhotos: (ImageMetadata | null)[] = [
             {'note' in svc && <div class="svc-note">{(svc as any).note}</div>}
             <a href={t.site.phoneLink} class="svc-cta">{svc.cta}</a>
           </div>
-          <div class="svc-block-photo">
-            {svcPhotos[i] ? <Image src={svcPhotos[i]!} alt={svc.photoAlt} loading="lazy" /> : svc.photoAlt}
-          </div>
+          {svcPhotos[i] && (
+            <div class="svc-block-photo">
+              <Image src={svcPhotos[i]!} alt={svc.photoAlt} loading="lazy" />
+            </div>
+          )}
         </div>
       </div>
     </section>

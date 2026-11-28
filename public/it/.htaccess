@@ -1,0 +1,2 @@
+# Localized 404 for /it/* (Apache).
+ErrorDocument 404 /it/404.html

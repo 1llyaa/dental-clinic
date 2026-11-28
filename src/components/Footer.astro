@@ -1,5 +1,7 @@
 ---
 import { getTranslations, type Locale } from '../i18n/utils';
+import { Image } from 'astro:assets';
+import logo from '../images/logo.png';
 
 interface Props {
   currentYear: number;
@@ -13,7 +15,9 @@ const prefix = locale === 'cs' ? '' : `/${locale}`;
   <div class="wrap">
     <div class="footer-inner">
       <div>
-        <div class="footer-brand">{t.footer.brand}</div>
+        <a href={prefix || '/'} class="footer-brand">
+          <Image src={logo} alt={t.footer.brand} width={220} height={90} loading="lazy" />
+        </a>
         <div class="footer-legal-id">
           {t.footer.legal1}<br />
           {t.footer.legal2}<br />

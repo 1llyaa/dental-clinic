@@ -1,6 +1,8 @@
 ---
 import { getTranslations, type Locale } from '../i18n/utils';
 import LangSwitch from './LangSwitch.astro';
+import { Image } from 'astro:assets';
+import logo from '../images/logo.png';
 
 interface Props { locale?: Locale; }
 const { locale = 'cs' } = Astro.props;
@@ -11,7 +13,9 @@ const isActive = (path: string) => pathname === path || pathname.startsWith(path
 ---
 <nav class="nav">
   <div class="nav-inner">
-    <a href={prefix || '/'} class="nav-logo">{t.nav.logo}</a>
+    <a href={prefix || '/'} class="nav-logo">
+      <Image src={logo} alt={t.nav.logo} width={220} height={90} loading="eager" />
+    </a>
     <div class="nav-toggle" id="nav-toggle" aria-label="Menu" role="button" tabindex="0">
       <span></span><span></span><span></span>
     </div>

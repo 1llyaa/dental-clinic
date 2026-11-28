@@ -2,10 +2,11 @@
   "site": {
     "phone": "+420 602 195 413",
     "phoneLink": "tel:+420602195413",
-    "email": "info@dentiyak.cz",
-    "emailLink": "mailto:info@dentiyak.cz",
+    "email": "info@dentiyak.com",
+    "emailLink": "mailto:info@dentiyak.com",
     "hours": "Mon–Fri 8:00–16:00",
-    "mapLink": "https://www.google.com/maps/d/u/1/embed?mid=16hd4Q2DBpQfH7EbOLrzV_YgObMLccNc&ehbc=2E312F&noprof=1",
+    "mapLink": "https://maps.app.goo.gl/AB4a5EynRgKasHpr7",
+    "mapyLink": "https://mapy.com/s/nojufofomo",
     "mapText": "View on map"
   },
   "topbar": {
@@ -383,7 +384,13 @@
       "addressLine1": "Krajinská 251/16",
       "addressLine2": "370 01 České Budějovice",
       "addressNote": "2nd floor, entrance next to Tesco",
-      "mapAlt": "Google Maps — Krajinská 251/16, České Budějovice"
+      "mapAlt": "Google Maps — Krajinská 251/16, České Budějovice",
+      "map": {
+        "text": "The map is loaded from Google Maps. Once you click, Google processes your data (e.g. your IP address).",
+        "button": "Show map",
+        "google": "Google Maps",
+        "mapy": "Mapy.com"
+      }
     },
     "newPatients": {
       "h2": "For new patients",

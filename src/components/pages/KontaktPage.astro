@@ -7,6 +7,7 @@ interface Props { locale: Locale; }
 const { locale } = Astro.props;
 const t = getTranslations(locale);
 const k = t.kontakt;
+const mapEmbedSrc = 'https://www.google.com/maps/d/u/1/embed?mid=16hd4Q2DBpQfH7EbOLrzV_YgObMLccNc&ehbc=2E312F&noprof=1';
 ---
 <Base title={k.meta.title} description={k.meta.description} locale={locale}>
 
@@ -45,13 +46,21 @@ const k = t.kontakt;
           </div>
         </div>
         <div class="fade-in" style="animation-delay:0.15s">
-          <div class="map-embed">
-            <iframe
-              src="https://www.google.com/maps/d/u/1/embed?mid=16hd4Q2DBpQfH7EbOLrzV_YgObMLccNc&ehbc=2E312F&noprof=1"
-              title={k.contact.mapAlt}
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-            ></iframe>
+          {/* Click-to-load: Google receives nothing until the visitor clicks (GDPR, no cookie banner needed). */}
+          <div class="map-embed" id="map-embed" data-src={mapEmbedSrc} data-title={k.contact.mapAlt}>
+            <div class="map-facade">
+              <svg class="map-facade-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s-7-6.2-7-12a7 7 0 0114 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="10" r="2.5"/>
+              </svg>
+              <p class="map-facade-address"><strong>{k.contact.addressLine1}</strong><br />{k.contact.addressLine2}</p>
+              <button type="button" class="map-facade-btn" id="map-load">{k.contact.map.button}</button>
+              <p class="map-facade-note">{k.contact.map.text}</p>
+              <p class="map-facade-links">
+                <a href={t.site.mapLink} target="_blank" rel="noopener">{k.contact.map.google}</a>
+                <span aria-hidden="true">·</span>
+                <a href={t.site.mapyLink} target="_blank" rel="noopener">{k.contact.map.mapy}</a>
+              </p>
+            </div>
           </div>
         </div>
       </div>
@@ -107,4 +116,15 @@ const observer = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
 document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+document.getElementById('map-load')?.addEventListener('click', () => {
+  const box = document.getElementById('map-embed');
+  if (!box) return;
+  const iframe = document.createElement('iframe');
+  iframe.src = box.dataset.src ?? '';
+  iframe.title = box.dataset.title ?? '';
+  iframe.referrerPolicy = 'no-referrer-when-downgrade';
+  iframe.setAttribute('allowfullscreen', '');
+  box.replaceChildren(iframe);
+});
 </script>

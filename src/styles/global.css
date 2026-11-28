@@ -33,7 +33,7 @@
   --border-light: #e8e0d0;
 
   --font-display: "Cormorant Garamond", Georgia, serif;
-  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-body: "DM Sans Variable", "DM Sans", system-ui, sans-serif;
 
   --cta-base: #2e8b57;
   --cta-hover: #256e46;
@@ -1521,6 +1521,65 @@ img {
   height: calc(100% + 56px);
   border: 0;
   display: block;
+}
+.map-facade {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 2rem;
+  text-align: center;
+  background:
+    repeating-linear-gradient(0deg, transparent 0 39px, var(--taupe-100) 39px 40px),
+    repeating-linear-gradient(90deg, transparent 0 39px, var(--taupe-100) 39px 40px),
+    var(--bg-surface);
+}
+.map-facade-pin {
+  width: 40px;
+  height: 40px;
+  color: var(--cta-base);
+}
+.map-facade-address {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text-primary);
+}
+.map-facade-btn {
+  padding: 12px 28px;
+  border: 1.5px solid var(--cta-base);
+  border-radius: 4px;
+  background: var(--cta-base);
+  color: white;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.map-facade-btn:hover {
+  opacity: 0.9;
+}
+.map-facade-note {
+  max-width: 320px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+.map-facade-links {
+  display: flex;
+  gap: 0.6rem;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+.map-facade-links a {
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--border-light);
+}
+.map-facade-links a:hover {
+  color: var(--text-primary);
 }
 
 /* ── NEW PATIENTS (kontakt) ── */

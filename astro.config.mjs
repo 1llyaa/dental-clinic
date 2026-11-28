@@ -27,7 +27,7 @@ const flattenLocale404 = {
 
 export default defineConfig({
   output: 'static',
-  site: 'https://dentiyak.cz',
+  site: 'https://dentiyak.com',
   integrations: [
     sitemap({ filter: (page) => !/\/404\/?$/.test(page) }),
     flattenLocale404,

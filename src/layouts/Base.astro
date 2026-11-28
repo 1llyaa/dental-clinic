@@ -1,4 +1,11 @@
 ---
+// Self-hosted fonts (no request to Google → no consent needed)
+import '@fontsource/cormorant-garamond/300.css';
+import '@fontsource/cormorant-garamond/400.css';
+import '@fontsource/cormorant-garamond/400-italic.css';
+import '@fontsource/cormorant-garamond/500.css';
+import '@fontsource/cormorant-garamond/600.css';
+import '@fontsource-variable/dm-sans/opsz.css';
 import '../styles/global.css';
 import Topbar from '../components/Topbar.astro';
 import Nav from '../components/Nav.astro';
@@ -28,7 +35,7 @@ const jsonLd = {
   legalName: 'DENTIYAK s.r.o.',
   taxID: '10670297',
   telephone: '+420602195413',
-  url: 'https://dentiyak.cz',
+  url: Astro.site!.toString().replace(/\/$/, ''),
   image: ogImageUrl.toString(),
   logo: logoUrl.toString(),
   address: {
@@ -80,13 +87,6 @@ const jsonLd = {
   <!-- JSON-LD -->
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap"
-    rel="stylesheet"
-  />
 </head>
 <body>
   <Topbar locale={locale} />

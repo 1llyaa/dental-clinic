@@ -1,0 +1,68 @@
+name: CI
+
+# Build on every push/PR. Pushes to main also deploy dist/ to static hosting over FTPS — see DEPLOY.md.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Deploy dry run (list changes, upload nothing)'
+        type: boolean
+        default: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Sanity-check dist/
+        run: |
+          for f in index.html 404.html en/404.html de/404.html it/404.html .htaccess sitemap-index.xml; do
+            test -f "dist/$f" || { echo "::error::dist/$f missing"; exit 1; }
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist
+          include-hidden-files: true # keep .htaccess files
+          retention-days: 14
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    environment: production
+    concurrency:
+      group: deploy-production
+      cancel-in-progress: false
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dist
+          path: dist
+      - run: sudo apt-get update -q && sudo apt-get install -y -q lftp
+      # --delete removes remote files that are no longer in dist/ (old hashed assets etc.).
+      # Excluded (never uploaded, never deleted): Wedos-owned folders in the web root
+      # (domains/, subdom/) and .well-known/ for Let's Encrypt validation.
+      - name: Mirror dist/ to web root
+        env:
+          FTP_HOST: ${{ secrets.FTP_HOST }}
+          FTP_USER: ${{ secrets.FTP_USER }}
+          LFTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_REMOTE_DIR: ${{ secrets.FTP_REMOTE_DIR }}
+          DRY_RUN: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: |
+          lftp --env-password -u "$FTP_USER" "ftp://$FTP_HOST" -e "
+            set ftp:ssl-force true; set ftp:ssl-protect-data true; set ssl:verify-certificate yes;
+            set net:max-retries 2; set net:timeout 30;
+            mirror --reverse --delete --verbose --parallel=4 $DRY_RUN \
+              --exclude-glob .well-known/ --exclude-glob domains/ --exclude-glob subdom/ \
+              dist/ '$FTP_REMOTE_DIR';
+            quit"

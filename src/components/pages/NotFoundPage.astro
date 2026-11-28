@@ -1,0 +1,25 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getTranslations, type Locale } from '../../i18n/utils';
+
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const t = getTranslations(locale);
+const n = t.notFound;
+const prefix = locale === 'cs' ? '' : `/${locale}`;
+---
+<Base title={n.meta.title} description={n.meta.description} locale={locale} noindex>
+
+  <section class="not-found">
+    <div class="wrap">
+      <div class="section-label">{n.label}</div>
+      <h1>{n.h1}</h1>
+      <p>{n.text}</p>
+      <div class="not-found-actions">
+        <a href={prefix || '/'} class="hero-cta">{n.home}</a>
+        <a href={t.site.phoneLink} class="not-found-phone">{n.call}: {t.site.phone}</a>
+      </div>
+    </div>
+  </section>
+
+</Base>

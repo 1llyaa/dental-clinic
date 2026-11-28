@@ -1,10 +1,37 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { rename, rmdir } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+
+const locales = ['cs', 'en', 'de', 'it'];
+
+// Astro emits /404.html for the root, but /en/404/index.html for locale 404s.
+// Static hosts look for <dir>/404.html, so flatten those after build.
+const flattenLocale404 = {
+  name: 'flatten-locale-404',
+  hooks: {
+    'astro:build:done': async ({ dir }) => {
+      const out = fileURLToPath(dir);
+      for (const locale of locales.slice(1)) {
+        const nested = `${out}${locale}/404/index.html`;
+        try {
+          await rename(nested, `${out}${locale}/404.html`);
+          await rmdir(`${out}${locale}/404`);
+        } catch (e) {
+          if (e.code !== 'ENOENT') throw e;
+        }
+      }
+    },
+  },
+};
 
 export default defineConfig({
   output: 'static',
   site: 'https://dentiyak.cz',
-  integrations: [sitemap()],
+  integrations: [
+    sitemap({ filter: (page) => !/\/404\/?$/.test(page) }),
+    flattenLocale404,
+  ],
   image: {
     endpoint: {
       route: '/_image',
@@ -13,7 +40,7 @@ export default defineConfig({
   },
   i18n: {
     defaultLocale: 'cs',
-    locales: ['cs', 'en', 'de', 'it'],
+    locales,
     routing: {
       prefixDefaultLocale: false
     }

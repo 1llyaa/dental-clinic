@@ -1,1 +1,13 @@
-{}
+{
+  "notFound": {
+    "meta": {
+      "title": "Seite nicht gefunden — Dentiyak",
+      "description": "Die angeforderte Seite existiert nicht."
+    },
+    "label": "Fehler 404",
+    "h1": "Seite nicht gefunden",
+    "text": "Die gesuchte Seite existiert nicht oder wurde verschoben. Gehen Sie zur Startseite oder rufen Sie uns an.",
+    "home": "Zur Startseite",
+    "call": "Anrufen"
+  }
+}

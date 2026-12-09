@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { rename, rmdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
+import { COMING_SOON } from './src/config.ts';
 
 const locales = ['cs', 'en', 'de', 'it'];
 
@@ -29,7 +30,10 @@ export default defineConfig({
   output: 'static',
   site: 'https://dentiyak.com',
   integrations: [
-    sitemap({ filter: (page) => !/\/404\/?$/.test(page) }),
+    sitemap({
+      filter: (page) =>
+        COMING_SOON ? page === 'https://dentiyak.com/' : !/\/404\/?$/.test(page),
+    }),
     flattenLocale404,
   ],
   image: {

@@ -10,6 +10,8 @@ import '../styles/global.css';
 import Topbar from '../components/Topbar.astro';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
+import ComingSoon from '../components/ComingSoon.astro';
+import { COMING_SOON } from '../config';
 import type { Locale } from '../i18n/utils';
 import logo from '../images/logo.png';
 
@@ -21,7 +23,17 @@ interface Props {
   noindex?: boolean;
 }
 
-const { title, description, ogTitle, locale = 'cs', noindex = false } = Astro.props;
+const props = Astro.props;
+// Coming-soon mode: every URL shows the same Czech placeholder; only the homepage is indexable.
+const { title, description, ogTitle, locale, noindex } = COMING_SOON
+  ? {
+      title: 'Dentiyak — Web připravujeme | Zubní klinika České Budějovice',
+      description: 'Dentiyak s.r.o. — zubní klinika v Českých Budějovicích. Nový web připravujeme, nové pacienty přijímáme. Tel. +420 602 195 413.',
+      ogTitle: undefined,
+      locale: 'cs' as Locale,
+      noindex: Astro.url.pathname !== '/',
+    }
+  : { locale: 'cs' as Locale, noindex: false, ...props };
 const currentYear = new Date().getFullYear();
 const ogLocaleMap: Record<Locale, string> = { cs: 'cs_CZ', en: 'en_US', de: 'de_DE', it: 'it_IT' };
 const ogImageUrl = new URL('/images/vybaveni.jpg', Astro.site);
@@ -89,9 +101,15 @@ const jsonLd = {
 
 </head>
 <body>
-  <Topbar locale={locale} />
-  <Nav locale={locale} />
-  <slot />
-  <Footer locale={locale} currentYear={currentYear} />
+  {COMING_SOON ? (
+    <ComingSoon />
+  ) : (
+    <>
+      <Topbar locale={locale} />
+      <Nav locale={locale} />
+      <slot />
+      <Footer locale={locale} currentYear={currentYear} />
+    </>
+  )}
 </body>
 </html>

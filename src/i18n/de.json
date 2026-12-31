@@ -1,4 +1,434 @@
 {
+  "site": {
+    "phone": "+420 602 195 413",
+    "phoneLink": "tel:+420602195413",
+    "email": "info@dentiyak.com",
+    "emailLink": "mailto:info@dentiyak.com",
+    "hours": "Mo–Fr 8:00–16:00",
+    "mapLink": "https://maps.app.goo.gl/AB4a5EynRgKasHpr7",
+    "mapyLink": "https://mapy.com/s/nojufofomo",
+    "mapText": "Auf der Karte anzeigen"
+  },
+  "topbar": {
+    "support": "Wir nehmen neue Patienten auf",
+    "addressLink": "Adresse und Karte"
+  },
+  "nav": {
+    "logo": "Dentiyak",
+    "services": "Leistungen",
+    "about": "Über uns",
+    "contact": "Kontakt"
+  },
+  "footer": {
+    "brand": "Dentiyak",
+    "legal1": "DENTIYAK s.r.o. · ID-Nr. (IČO) 10670297",
+    "legal2": "Krajinská 251/16, 370 01 České Budějovice",
+    "legal3": "Eingetragen: Kreisgericht České Budějovice, Abt. C, Einl. 30837",
+    "gdpr": "Datenschutz"
+  },
+  "home": {
+    "meta": {
+      "title": "Dentiyak — Zahnklinik in České Budějovice",
+      "description": "Dentiyak s.r.o. — Zahnklinik in České Budějovice. Implantate, ästhetische Zahnmedizin, PRF-Therapie, Dentalhygiene. Wir nehmen neue Patienten auf."
+    },
+    "hero": {
+      "h1": "Ein Zahnarzt, dem Sie vom ersten Besuch an vertrauen",
+      "sub": "Von Implantaten bis zur ästhetischen Behandlung — wir arbeiten mit eigenem Labor und mit Ausstattung, die es uns erlaubt, die Dinge richtig zu machen. Wir nehmen neue Patienten auf.",
+      "cta": "Rufen Sie uns an",
+      "support": "Unsere Rezeption ist an jedem Werktag für Sie da.",
+      "photoAlt": "Foto der Zahnärztin",
+      "doctorName": "MDDr. Nina Štěrbáková",
+      "doctorRole": "Leitende Zahnärztin"
+    },
+    "whyUs": {
+      "cards": [
+        {
+          "title": "Eigenes Labor",
+          "text": "Kronen und Veneers entstehen bei uns im Haus — kürzere Wartezeit, präziseres Ergebnis."
+        },
+        {
+          "title": "Moderne Ausstattung",
+          "text": "3D-Röntgen, Operationsmikroskop und Intraoralscanner."
+        },
+        {
+          "title": "PRF-Therapie",
+          "text": "Autologe Regeneration aus eigenem Blut bei Implantationen und Extraktionen."
+        },
+        {
+          "title": "Lachgas",
+          "text": "Sedierung mit Distickstoffmonoxid für Patienten, die mehr Ruhe brauchen."
+        }
+      ]
+    },
+    "services": {
+      "title": "Die Behandlung, die Sie suchen",
+      "cards": [
+        {
+          "id": "implantaty",
+          "title": "Implantate",
+          "text": "Dauerhafter Ersatz für einen fehlenden Zahn, gefertigt im eigenen Labor.",
+          "photoAlt": "Foto eines Implantats",
+          "link": "Mehr erfahren →"
+        },
+        {
+          "id": "prf",
+          "title": "PRF-Therapie",
+          "text": "Heilung, unterstützt durch das eigene Blut des Patienten — weniger Komplikationen nach Eingriffen.",
+          "photoAlt": "Foto PRF",
+          "link": "Mehr erfahren →"
+        },
+        {
+          "id": "estetika",
+          "title": "Ästhetische Zahnmedizin",
+          "text": "Veneers, Kronen oder Komposit — kontrolliert mit dem 3D-Scanner.",
+          "photoAlt": "Foto ästhetische Zahnmedizin",
+          "link": "Mehr erfahren →"
+        },
+        {
+          "id": "hygiena",
+          "title": "Dentalhygiene",
+          "text": "Verlängert die Lebensdauer von Füllungen, Kronen und Implantaten.",
+          "photoAlt": "Foto Dentalhygiene",
+          "link": "Mehr erfahren →"
+        }
+      ],
+      "tagsTitle": "Außerdem bieten wir",
+      "tags": [
+        { "id": "zachovna", "text": "Zahnerhaltung" },
+        { "id": "chirurgie", "text": "Oralchirurgie" },
+        { "id": "beleni", "text": "Zahnaufhellung" },
+        { "id": "rajsky-plyn", "text": "Lachgas" },
+        { "id": "ortodoncie", "text": "Kieferorthopädie" }
+      ]
+    },
+    "team": {
+      "label": "Ihr Team",
+      "title": "Die Menschen, die sich um Sie kümmern",
+      "members": [
+        { "name": "MDDr. Nina Štěrbáková", "role": "Leitende Zahnärztin", "photo": "nina-sterbakova.jpg" },
+        { "name": "MDDr. Eva Richterová", "role": "Zahnärztin", "photo": "eva-richterova.jpg" },
+        { "name": "MDDr. Alžběta Votrubová", "role": "Zahnärztin", "photo": "alzbeta-votrubova.jpg" },
+        { "name": "Radka Paulusová, DiS.", "role": "Dentalhygienikerin", "photo": "radka-paulusova.jpg" },
+        { "name": "Natálie Barčáková, DiS.", "role": "Dentalhygienikerin", "photo": "natalie-barcakova.jpg" },
+        { "name": "Eva Kýčková", "role": "Zahnarzthelferin", "photo": "eva-kyckova.jpg" },
+        { "name": "Romana Parýzková", "role": "Zahnarzthelferin", "photo": "romana-paryzkova.jpg" },
+        { "name": "Lucie Sluková", "role": "Zahnarzthelferin", "photo": "lucie-slukova.jpg" }
+      ]
+    },
+    "reviews": {
+      "label": "Referenzen",
+      "title": "Was unsere Patienten sagen.",
+      "sub": "Platz für echte Patientenbewertungen — wir ergänzen sie, sobald die ersten Google-Bewertungen vorliegen.",
+      "score": "4,9",
+      "count": "[N] Bewertungen",
+      "googleMark": "Google-Bewertungen",
+      "cards": [
+        { "quote": "Hier steht ein Patientenzitat aus einer Google-Bewertung.", "author": "Name des Patienten" },
+        { "quote": "Hier steht ein Patientenzitat aus einer Google-Bewertung.", "author": "Name des Patienten" },
+        { "quote": "Hier steht ein Patientenzitat aus einer Google-Bewertung.", "author": "Name des Patienten" },
+        { "quote": "Hier steht ein Patientenzitat aus einer Google-Bewertung.", "author": "Name des Patienten" }
+      ]
+    },
+    "faq": {
+      "title": "Häufige Fragen",
+      "items": [
+        {
+          "q": "Ich habe beim Zahnarzt schlechte Erfahrungen gemacht. Wie wird es diesmal?",
+          "a": "Das verstehen wir und nehmen es ernst. Deshalb arbeiten wir unter dem Mikroskop, präzise und in Ruhe, die auch Ihnen Raum gibt. Und wenn die Angst zu groß ist, haben wir Lachgas.",
+          "open": false
+        },
+        {
+          "q": "Ich weiß nicht, ob ich mir das leisten kann. Wo erfahre ich den Preis?",
+          "a": "Bei der ersten Beratung erhalten Sie einen konkreten Behandlungsplan mit klarem Preis — noch bevor Sie sich entscheiden. Ohne Verpflichtungen im Voraus.",
+          "open": false
+        },
+        {
+          "q": "Ich suche schon lange einen Zahnarzt und werde nirgends aufgenommen. Kann ich es bei Ihnen versuchen?",
+          "a": "Ja, neue Patienten sind bei uns willkommen. Rufen Sie einfach an unter <strong>+420 602 195 413</strong> — die Rezeption ist an jedem Werktag von 8:00 bis 16:00 Uhr erreichbar.",
+          "open": false
+        },
+        {
+          "q": "Mit welchen Krankenkassen arbeiten Sie zusammen?",
+          "a": "Wir haben Verträge mit den tschechischen Krankenkassen VZP (111), ČPZP (205), OZP (207), VoZP (201) und ZPMV (211). Zusatzleistungen wie Implantate, Ästhetik oder Zahnaufhellung zahlen Sie direkt — den Preis nennen wir Ihnen vorab nach der Beratung.",
+          "open": false
+        }
+      ]
+    },
+    "cta": {
+      "label": "Termin",
+      "title": "Rufen Sie an. Den Rest erledigen wir.",
+      "sub": "Die Rezeption hilft Ihnen, einen Termin zu finden, und beantwortet grundlegende Fragen schon vor Ihrem Besuch.",
+      "hours": "Mo–Fr 8:00–16:00"
+    }
+  },
+  "sluzby": {
+    "meta": {
+      "title": "Leistungen — Dentiyak Zahnklinik",
+      "description": "Leistungen der Zahnklinik Dentiyak: Implantate, PRF-Therapie, ästhetische Zahnmedizin, Dentalhygiene, Lachgas, Oralchirurgie, Kinderzahnheilkunde und mehr."
+    },
+    "header": {
+      "h1": "Die Behandlung, die Sie suchen",
+      "sub": "Jede Behandlung beginnt mit einer Beratung und einem Plan — Sie wissen vorher, was Sie erwartet, was es kostet und warum wir es genau so machen."
+    },
+    "anchors": [
+      { "id": "implantaty", "text": "Implantate", "priority": true },
+      { "id": "prf", "text": "PRF-Therapie", "priority": true },
+      { "id": "estetika", "text": "Ästhetik", "priority": true },
+      { "id": "hygiena", "text": "Dentalhygiene", "priority": true },
+      { "id": "rajsky-plyn", "text": "Lachgas", "priority": true },
+      { "id": "zachovna", "text": "Zahnerhaltung", "priority": false },
+      { "id": "chirurgie", "text": "Chirurgie", "priority": false },
+      { "id": "beleni", "text": "Zahnaufhellung", "priority": false },
+      { "id": "ortodoncie", "text": "Kieferorthopädie", "priority": false }
+    ],
+    "cta": {
+      "label": "Termin",
+      "title": "Sie wissen nicht, wo Sie anfangen sollen?",
+      "sub": "Rufen Sie an — die Rezeption hilft Ihnen, einen Termin zu finden, und beantwortet grundlegende Fragen schon vor Ihrem Besuch.",
+      "hours": "Mo–Fr 8:00–16:00"
+    },
+    "services": [
+      {
+        "id": "implantaty",
+        "title": "Implantate",
+        "photoAlt": "Foto eines Implantats",
+        "paragraphs": [
+          "Ein fehlender Zahn muss kein Kompromiss sein. Ein Zahnimplantat ist eine Titanwurzel, die in den Kiefer eingesetzt und mit einer Krone versorgt wird — optisch und funktionell nicht vom eigenen Zahn zu unterscheiden.",
+          "Implantate planen wir auf Grundlage einer 3D-Röntgenaufnahme, die uns die genaue Knochenstruktur zeigt. Den Zahnersatz — Kronen, Brücken und Vollprothesen — fertigen wir im eigenen Labor. So kontrollieren wir die Qualität von Anfang bis Ende und verkürzen die Wartezeit auf das Ergebnis.",
+          "Bei chirurgischen Eingriffen setzen wir die PRF-Therapie ein, die mit dem eigenen Blut des Patienten die natürliche Heilung des Gewebes unterstützt."
+        ],
+        "note": "Den Preis eines Implantats legen wir individuell nach der Beratung fest.",
+        "cta": "Rufen Sie an — wir besprechen, was Sie brauchen"
+      },
+      {
+        "id": "prf",
+        "title": "PRF-Therapie — Heilung aus eigenem Blut",
+        "photoAlt": "Foto der PRF-Zentrifuge",
+        "intro": "PRF ist eine autologe Regenerationsmethode, die das eigene Blut des Patienten nutzt. Aus einer kleinen Blutprobe wird durch Zentrifugation ein Konzentrat mit Wachstumsfaktoren und bioaktiven Molekülen gewonnen. Es wird direkt an der Behandlungsstelle aufgetragen und unterstützt dort die natürlichen Heilungsprozesse, die Kollagenbildung und die Zellerneuerung.",
+        "listHeading": "In der Zahnmedizin setzen wir PRF ein bei:",
+        "list": [
+          "Unterstützung der Heilung nach Extraktionen",
+          "Implantologischen Eingriffen",
+          "Regeneration des Zahnhalteapparats",
+          "Knochenaufbau und Sinuslift",
+          "Behandlung von Parodontitis"
+        ],
+        "additionalUse": "Weitere Anwendungsbereiche: ästhetische Medizin (bessere Hautqualität, Reduktion feiner Fältchen, Hautelastizität, Regeneration nach Eingriffen, Erscheinungsbild von Narben), Förderung des Haarwachstums (androgenetische Alopezie, diffuser Haarausfall) und Bewegungsapparat (Arthrose, Gelenkschmerzen, Tendinopathien).",
+        "safety": "Sicherheit: PRF nutzt ausschließlich körpereigenes biologisches Material des Patienten — das Risiko einer allergischen Reaktion ist minimal und die Bioverträglichkeit hoch. Die Behandlung dauert etwa 30–60 Minuten.",
+        "note": "Ob eine PRF-Therapie geeignet ist, entscheidet der Arzt nach der Beratung.",
+        "cta": "Rufen Sie an und vereinbaren Sie einen Termin"
+      },
+      {
+        "id": "estetika",
+        "title": "Ästhetische Zahnmedizin",
+        "photoAlt": "Foto ästhetische Zahnmedizin",
+        "paragraphs": [
+          "Veneers, Kronen, Kompositkorrekturen oder vollständige Gebisssanierungen — ästhetische Behandlungen beruhen bei uns auf präziser Diagnostik mit dem Intraoralscanner und der Arbeit im eigenen Labor.",
+          "Jeden Eingriff planen wir so, dass das Ergebnis natürlich aussieht. Wir machen kein „Hollywood-Lächeln“ im Schnellverfahren — wir machen Zähne, die zu Ihrem Gesicht passen und lange halten."
+        ],
+        "cta": "Vereinbaren Sie eine Beratung"
+      },
+      {
+        "id": "hygiena",
+        "title": "Dentalhygiene",
+        "photoAlt": "Foto Dentalhygiene",
+        "paragraphs": [
+          "Regelmäßige professionelle Zahnreinigung verlängert die Lebensdauer von Füllungen, Kronen und Implantaten. Sie entfernt Zahnstein und Verfärbungen, die Sie mit häuslicher Pflege nicht beseitigen können.",
+          "Die Dentalhygienikerin zeigt Ihnen außerdem, wie Sie Ihre Zähne zu Hause richtig pflegen — die richtige Putztechnik, Interdentalbürsten, Zahnseide. Vorbeugen ist immer günstiger als behandeln."
+        ],
+        "cta": "Termin für die Dentalhygiene vereinbaren"
+      },
+      {
+        "id": "rajsky-plyn",
+        "title": "Behandlung mit Lachgas",
+        "photoAlt": "Foto Lachgas",
+        "paragraphs": [
+          "Wenn Sie Angst vor der Behandlung haben, müssen Sie sich dafür nicht schämen — und Sie müssen deswegen den Zahnarztbesuch nicht aufschieben.",
+          "Lachgas (Distickstoffmonoxid) wird während der Behandlung über eine Nasenmaske eingeatmet. Es entspannt und dämpft die Wahrnehmung unangenehmer Reize. Der Patient bleibt bei Bewusstsein, atmet selbstständig, und nach der Behandlung lässt die Wirkung schnell nach.",
+          "Lachgas bieten wir Erwachsenen und Kindern an. Es ist ein sicherer Weg, eine Behandlung in Ruhe zu überstehen."
+        ],
+        "cta": "Sagen Sie der Rezeption, dass Sie Interesse haben"
+      },
+      {
+        "id": "zachovna",
+        "title": "Zahnerhaltung",
+        "photoAlt": "Foto Zahnerhaltung",
+        "paragraphs": [
+          "Füllungen, Wurzelkanalbehandlungen, Kariesbehandlung — die Grundlage dessen, wofür Sie zum Zahnarzt gehen. Wir arbeiten unter dem Mikroskop, das uns Details zeigt, die mit bloßem Auge nicht sichtbar sind. Das bedeutet präzisere Arbeit, kleinere Eingriffe und bessere Ergebnisse.",
+          "Materialien für Füllungen und Rekonstruktionen wählen wir je nach Situation — immer mit Blick auf Haltbarkeit und Ästhetik."
+        ],
+        "cta": "Termin vereinbaren"
+      },
+      {
+        "id": "chirurgie",
+        "title": "Chirurgische Eingriffe",
+        "photoAlt": "Foto Oralchirurgie",
+        "paragraphs": [
+          "Entfernung von Weisheitszähnen, chirurgische Entfernung verlagerter Zähne, Wurzelspitzenresektionen und weitere chirurgische Eingriffe in der Mundhöhle.",
+          "Bei chirurgischen Eingriffen setzen wir standardmäßig die PRF-Therapie ein — ein Konzentrat aus dem eigenen Blut des Patienten, das die Heilung unterstützt und das Risiko von Komplikationen nach dem Eingriff senkt. Die Eingriffe planen wir auf Grundlage einer 3D-Röntgenaufnahme."
+        ],
+        "cta": "Rufen Sie an und vereinbaren Sie eine Beratung"
+      },
+      {
+        "id": "beleni",
+        "title": "Zahnaufhellung",
+        "photoAlt": "Foto Zahnaufhellung",
+        "paragraphs": [
+          "Professionelles Bleaching in der Praxis ist sicherer und wirksamer als Heimsets aus der Drogerie. Das Ergebnis ist sichtbar, aber natürlich — kein Porzellanweiß, sondern Ihr eigener Farbton ohne Verfärbungen und Ablagerungen.",
+          "Vor dem Bleaching empfehlen wir eine Dentalhygiene — eine saubere Zahnoberfläche reagiert besser auf die Aufhellung."
+        ],
+        "cta": "Vereinbaren Sie eine Beratung"
+      },
+      {
+        "id": "ortodoncie",
+        "title": "Kieferorthopädie",
+        "photoAlt": "Foto Kieferorthopädie",
+        "paragraphs": [
+          "Zahnspangen und Bisskorrekturen bieten wir in Zusammenarbeit mit einem externen Kieferorthopäden an. Wenn Sie wissen möchten, ob eine kieferorthopädische Behandlung sinnvoll ist, beginnen Sie mit einer Beratung bei uns — nach der Untersuchung überweisen wir Sie an den Spezialisten, mit dem wir seit Langem zusammenarbeiten."
+        ],
+        "cta": "Rufen Sie an und vereinbaren Sie eine Beratung"
+      }
+    ]
+  },
+  "onas": {
+    "meta": {
+      "title": "Über uns — Dentiyak Zahnklinik",
+      "description": "Lernen Sie das Team der Zahnklinik Dentiyak in České Budějovice kennen. Eigenes Labor, 3D-Röntgen, Mikroskop, PRF-Therapie. MDDr. Nina Štěrbáková."
+    },
+    "header": {
+      "h1": "Über uns",
+      "sub": "Wir sind eine Zahnklinik, in der man sich Zeit für Sie nimmt. Wir arbeiten mit Ausstattung, die uns Präzision erlaubt, und mit einer Haltung, die Ihnen erlaubt, entspannt zu sein."
+    },
+    "story": {
+      "h2": "So arbeiten wir",
+      "paragraphs": [
+        "Dentiyak ist eine Klinik, die auf einem einfachen Prinzip beruht — die Dinge richtig machen und sich Zeit dafür nehmen. Wir jagen keinen Patientenzahlen hinterher. Jede Behandlung beginnt mit einer Beratung, in der wir gemeinsam besprechen, was nötig ist, und einen Behandlungsplan mit klarem Preis vorschlagen.",
+        "Wir haben ein eigenes Zahnlabor — Kronen, Brücken und prothetische Arbeiten fertigen wir im Haus. Das bedeutet kürzere Wartezeiten, direkte Kommunikation mit dem Techniker und Qualitätskontrolle von Anfang bis Ende.",
+        "Wir arbeiten mit 3D-Röntgen, Operationsmikroskop und Intraoralscanner. Wir setzen die PRF-Therapie ein — eine Regenerationsmethode aus dem eigenen Blut des Patienten, die die Heilung nach chirurgischen Eingriffen unterstützt. Und für Patienten, die Angst vor der Behandlung haben, bieten wir Lachgas an."
+      ],
+      "photoAlt": "Foto der Klinikräume"
+    },
+    "team": {
+      "label": "Ihr Team",
+      "title": "Die Menschen, die sich um Sie kümmern",
+      "members": [
+        { "name": "MDDr. Nina Štěrbáková", "role": "Leitende Zahnärztin", "photo": "nina-sterbakova.jpg" },
+        { "name": "MDDr. Eva Richterová", "role": "Zahnärztin", "photo": "eva-richterova.jpg" },
+        { "name": "MDDr. Alžběta Votrubová", "role": "Zahnärztin", "photo": "alzbeta-votrubova.jpg" },
+        { "name": "Radka Paulusová, DiS.", "role": "Dentalhygienikerin", "photo": "radka-paulusova.jpg" },
+        { "name": "Natálie Barčáková, DiS.", "role": "Dentalhygienikerin", "photo": "natalie-barcakova.jpg" },
+        { "name": "Eva Kýčková", "role": "Zahnarzthelferin", "photo": "eva-kyckova.jpg" },
+        { "name": "Romana Parýzková", "role": "Zahnarzthelferin", "photo": "romana-paryzkova.jpg" },
+        { "name": "Lucie Sluková", "role": "Zahnarzthelferin", "photo": "lucie-slukova.jpg" }
+      ]
+    },
+    "equip": {
+      "title": "Womit wir arbeiten",
+      "cards": [
+        {
+          "title": "3D-Röntgen (DVT)",
+          "text": "Dreidimensionale Aufnahme, die Knochenstruktur, Lage der Nerven und Wurzeln zeigt. Grundlage für die Planung von Implantaten und chirurgischen Eingriffen."
+        },
+        {
+          "title": "Operationsmikroskop",
+          "text": "Vergrößerung, die Details sichtbar macht, die mit bloßem Auge nicht zu erkennen sind. Präzisere Arbeit, kleinere Eingriffe."
+        },
+        {
+          "title": "Intraoralscanner",
+          "text": "Digitaler Abdruck des Gebisses ohne unangenehme Abdruckmasse. Präziser, schneller, angenehmer."
+        },
+        {
+          "title": "Eigenes Labor",
+          "text": "Kronen, Brücken und prothetische Arbeiten direkt vor Ort gefertigt — direkte Qualitätskontrolle, kürzere Wartezeit."
+        },
+        {
+          "title": "PRF-Zentrifuge",
+          "text": "Herstellung eines Konzentrats aus dem eigenen Blut des Patienten zur Unterstützung der natürlichen Heilung nach Eingriffen."
+        }
+      ]
+    },
+    "insurance": {
+      "h2": "Vertragskrankenkassen",
+      "text": "Bei Leistungen, die von der tschechischen Krankenversicherung übernommen werden, zahlen Sie nichts. Zusatzleistungen (Implantate, Ästhetik, Zahnaufhellung, Dentalhygiene) werden direkt bezahlt — den Preis nennen wir Ihnen vorab nach der Beratung.",
+      "tags": [
+        "VZP (111)",
+        "ČPZP (205)",
+        "OZP (207)",
+        "VoZP (201)",
+        "ZPMV (211)"
+      ]
+    },
+    "cta": {
+      "label": "Termin",
+      "title": "Möchten Sie uns persönlich kennenlernen?",
+      "sub": "Rufen Sie an — wir vereinbaren eine erste Beratung, in der wir besprechen, was Sie brauchen, und einen Plan vorschlagen.",
+      "hours": "Mo–Fr 8:00–16:00"
+    }
+  },
+  "kontakt": {
+    "meta": {
+      "title": "Kontakt — Dentiyak Zahnklinik",
+      "description": "Kontaktieren Sie die Zahnklinik Dentiyak in České Budějovice. Telefon +420 602 195 413, Krajinská 251/16. Mo–Fr 8:00–16:00. Wir nehmen neue Patienten auf."
+    },
+    "header": {
+      "h1": "Kontakt",
+      "sub": "Alles erledigen Sie mit einem Anruf. Unsere Rezeption ist an jedem Werktag für Sie da."
+    },
+    "contact": {
+      "phoneHeading": "Rufen Sie uns an",
+      "hoursHeading": "Sprechzeiten",
+      "addressHeading": "So finden Sie uns",
+      "hours": [
+        { "day": "Montag", "time": "8:00 – 16:00" },
+        { "day": "Dienstag", "time": "8:00 – 16:00" },
+        { "day": "Mittwoch", "time": "8:00 – 16:00" },
+        { "day": "Donnerstag", "time": "8:00 – 16:00" },
+        { "day": "Freitag", "time": "8:00 – 16:00" },
+        { "day": "Samstag", "time": "Geschlossen", "closed": true },
+        { "day": "Sonntag", "time": "Geschlossen", "closed": true }
+      ],
+      "addressLine1": "Krajinská 251/16",
+      "addressLine2": "370 01 České Budějovice",
+      "addressNote": "2. Stock, Eingang neben Tesco",
+      "mapAlt": "Google Maps — Krajinská 251/16, České Budějovice",
+      "map": {
+        "text": "Die Karte wird von Google Maps geladen. Nach dem Klick verarbeitet Google Ihre Daten (z. B. Ihre IP-Adresse).",
+        "button": "Karte anzeigen",
+        "google": "Google Maps",
+        "mapy": "Mapy.com"
+      }
+    },
+    "newPatients": {
+      "h2": "Für neue Patienten",
+      "paragraphs": [
+        "Sie sind zum ersten Mal bei uns? Sie müssen nichts vorbereiten — ein Anruf genügt.",
+        "Die Rezeption fragt nach Ihrem Namen, Ihrer Telefonnummer, Ihrer Krankenkasse und Ihrem Anliegen. Beim ersten Besuch untersucht Sie der Arzt, bespricht die Situation mit Ihnen und schlägt einen Behandlungsplan mit Preis vor. Ohne Verpflichtung — Sie entscheiden, wenn Sie alle Informationen haben.",
+        "Neue Patienten sind bei uns willkommen."
+      ],
+      "cta": "Rufen Sie an und vereinbaren Sie einen Termin"
+    },
+    "emergency": {
+      "h2": "Akute Schmerzen außerhalb der Sprechzeiten",
+      "intro": "Wenn Sie akute Zahnschmerzen haben und unsere Praxis geschlossen ist, wenden Sie sich an den zahnärztlichen Notdienst:",
+      "name": "Zubní pohotovost s.r.o.",
+      "address": "Lidická tř. 78, 370 01 České Budějovice",
+      "addressNote": "(Gebäude der Česká spořitelna, Eingang von der Lidická třída, 1. Stock)",
+      "url": "www.zubnipohotovostcb.cz",
+      "hoursHeading": "Sprechzeiten des Notdienstes:",
+      "hours1": "Mo–Fr: 16:00 – 22:00",
+      "hours2": "Sa, So, Feiertage: 8:00 – 20:00"
+    },
+    "legalId": {
+      "h2": "Angaben zum Anbieter",
+      "text": "DENTIYAK s.r.o.\nID-Nr. (IČO): 10670297 · USt-IdNr. (DIČ): CZ10670297\nKrajinská 251/16, České Budějovice 1, 370 01 České Budějovice\nEingetragen im Handelsregister beim Kreisgericht České Budějovice, Abteilung C, Einlage 30837"
+    },
+    "cta": {
+      "label": "Termin",
+      "title": "Rufen Sie an. Den Rest erledigen wir.",
+      "sub": "Die Rezeption hilft Ihnen, einen Termin zu finden, und beantwortet grundlegende Fragen schon vor Ihrem Besuch.",
+      "hours": "Mo–Fr 8:00–16:00"
+    }
+  },
   "notFound": {
     "meta": {
       "title": "Seite nicht gefunden — Dentiyak",

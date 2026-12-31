@@ -17,6 +17,11 @@ interface Props { locale: Locale; }
 const { locale } = Astro.props;
 const t = getTranslations(locale);
 const s = t.sluzby;
+// "Label: text" → "<strong>Label:</strong> text" (label comes from the translation itself)
+const boldLabel = (str: string) => {
+  const i = str.indexOf(': ');
+  return i === -1 ? str : `<strong>${str.slice(0, i + 1)}</strong> ${str.slice(i + 2)}`;
+};
 const svcPhotos: (ImageMetadata | null)[] = [
   implantatyImg,
   prfCentrifugaImg,
@@ -60,9 +65,9 @@ const svcPhotos: (ImageMetadata | null)[] = [
                 <ul class="svc-list">
                   {(svc as any).list.map((item: string) => <li>{item}</li>)}
                 </ul>
-                <p set:html={`<strong>Další oblasti využití:</strong> ${(svc as any).additionalUse.replace('Další oblasti využití: ', '')}`} />
+                <p set:html={boldLabel((svc as any).additionalUse)} />
                 <div class="svc-safety">
-                  <p set:html={`<strong>Bezpečnost:</strong> ${(svc as any).safety.replace('Bezpečnost: ', '')}`} />
+                  <p set:html={boldLabel((svc as any).safety)} />
                 </div>
               </>
             )}
